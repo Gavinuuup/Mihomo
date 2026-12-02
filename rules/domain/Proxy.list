@@ -1,8 +1,8 @@
 # NAME: Proxy
 # AUTHOR: Gavinuuup
-# UPDATED: 2026-12-02 01:10:10
-# TOTAL: 27264
-# BASE: 27251
+# UPDATED: 2026-12-03 06:32:20
+# TOTAL: 27260
+# BASE: 27247
 # CUSTOM: 15
 1password.drift.click
 3dns-1.adobe.com
@@ -53,7 +53,6 @@ api.viu.now.com
 apkmirror.disqus.com
 apl-hamivideo.cdn.hinet.net
 apple-tv-plus-press.apple.com
-apple.com.akadns.net
 appleworldwidedeveloper.hb-api.omtrdc.net
 appleworldwidedeveloper.sc.omtrdc.net
 appsgenaiserver-pa.clients.google.com
@@ -105,7 +104,6 @@ clients1.google.com
 cloudaicompanion.googleapis.com
 cloudcode-pa.googleapis.com
 cloudsync-prod.s3.amazonaws.com
-configuration-lb.ls-apple.com.akadns.net
 copilot-proxy.githubusercontent.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
@@ -418,7 +416,6 @@ psg-int-eastus.cloudapp.net
 pubg1.battleye.com
 public-us-pingsx.api.clonoth.com
 publicca.googleapis.com
-push-apple.com.akadns.net
 pvr-hamivideo.cdn.hinet.net
 q676790b.pmhcjk.com
 qualcomm.sc.omtrdc.net
@@ -771,7 +768,6 @@ wwis-dubc1-vip96.adobe.com
 wwis-dubc1-vip97.adobe.com
 wwis-dubc1-vip98.adobe.com
 wwis-dubc1-vip99.adobe.com
-www-cdn.icloud.com.akadns.net
 www.microsoft.com
 www.quora.com.cdn.cloudflare.net
 xtls.github.io
