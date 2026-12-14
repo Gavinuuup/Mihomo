@@ -1,8 +1,8 @@
 # NAME: AI
 # AUTHOR: Gavinuuup
-# UPDATED: 2026-12-13 22:16:07
-# TOTAL: 325
-# BASE: 323
+# UPDATED: 2026-12-14 23:24:55
+# TOTAL: 327
+# BASE: 325
 # CUSTOM: 2
 +.agentclientprotocol.com
 +.ai.com
@@ -209,6 +209,8 @@
 +.pplx.ai
 +.proactivebackend-pa.googleapis.com
 +.qoder.com
++.qwen.ai
++.qwenlm.ai
 +.replicate.com
 +.replika.com
 +.robinfrontend-pa.googleapis.com
